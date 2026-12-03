@@ -36,8 +36,8 @@
             <!-- <p class="eyebrow">Computer Science · Cornell Engineering</p> -->
             <h1>Andrea Richard</h1>
             <p class="tagline">Great to meet you!
-              I'm currently a senior at Cornell University intending to pursue a Master's of Engineering in Computer Science, with a cybersecurity focus.
-              I'm interested in quantum computing, cybersecurity, machine learning, data science, and robotics. Outside of computer science, I also take courses in finance, astronomy and archaeology.
+              I'm currently a senior at Cornell University set to graduate in May 2027.
+              I'm interested in quantum computing, cybersecurity, machine learning, data science, and robotics. Outside of computer science, I take courses in finance, astronomy and archaeology.
             </p>
             <p class="tagline">I have experience in development across the fullstack, AI tooling, and teaching robotics concepts. I enjoy building software that targets real-world problems and learning new technologies. I'm open to working in any industry!</p>
             <!-- <p class="blurb">Intro blurb placeholder — two or three sentences on who you are, what you build, and what you're looking for next.</p> -->
@@ -73,11 +73,6 @@
                   <td data-label="Degree"><h3>B.S., Computer Science</h3></td>
                   <!-- <td data-label="Focus">College of Engineering</td> -->
                   <td data-label="Expected" class="when">May 2027</td>
-                </tr>
-                <tr>
-                  <td data-label="Degree"><h3>Intended M.Eng., Computer Science</h3></td>
-                  <!-- <td data-label="Focus">Accelerated master's program</td> -->
-                  <td data-label="Expected" class="when">Dec 2027</td>
                 </tr>
               </tbody>
             </table>
@@ -285,6 +280,65 @@
                   <td data-label="Details">
                     <ul>
                       <li>Designed and coded an HTML/CSS website encoding a Base64-encrypted flag within an image for players to discover.</li>
+                    </ul>
+                  </td>
+                </tr>
+                                <tr>
+                  <td data-label="Year" class="when">Ongoing</td>
+                  <td data-label="Project"><h3>Multiplayer Tetris Bot &amp; Game Server</h3><span class="sub">Rust · Team of 4</span></td>
+                  <td data-label="Details">
+                    <ul>
+                      <li>Parallelized the bot's tree search across cores using Rayon, and co-designed its placement search and reward function.</li>
+                      <li>Built a 40-line timing benchmark. Across 8 random seeds the bot cleared 40 lines with no top-outs, and its slowest move took 0.42 ms, about 40× under the 16.7 ms (60 Hz) frame budget. It also passed on a Google Cloud VM.</li>
+                      <li>Profiled release builds with samply. The search hot path was placement simulation and collision checks, and short runs were dominated by loading config and writing trace files rather than bot logic.</li>
+                      <li>The team built a TCP game server with matchmaking, an Elo leaderboard and fixed-tick game sessions, implemented in multi-process, multi-threaded and async versions and load-tested on Google Cloud.</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Year" class="when">2026</td>
+                  <td data-label="Project"><h3>Unix Shell &amp; Subprocess Library</h3><span class="sub">Rust · C</span></td>
+                  <td data-label="Details">
+                    <ul>
+                      <li>Built an interactive shell in Rust with a REPL, parser, multi-stage pipelines, file redirection (&lt;, &gt;, &gt;&gt;), and built-in cd/exit.</li>
+                      <li>Earlier wrote a POSIX process library in C using fork, pipes, dup2, waitpid, EINTR handling, and zombie reaping.</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Year" class="when">2026</td>
+                  <td data-label="Project"><h3>Reliable Transport over UDP</h3><span class="sub">Python</span></td>
+                  <td data-label="Details">
+                    <ul>
+                      <li>Implemented a reliable data-transfer protocol with a connection handshake, sequence numbers, a threaded ACK listener, timeout-based retransmission and packet fragmentation.</li>
+                      <li>Delivered data correctly under heavy packet loss and reordering.</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Year" class="when">2026</td>
+                  <td data-label="Project"><h3>RISC-V CPU Simulator</h3><span class="sub">C</span></td>
+                  <td data-label="Details">
+                    <ul>
+                      <li>Built a stage-by-stage simulator (fetch, decode, execute, memory, writeback) for a 64-bit RISC-V subset: arithmetic, logical, shift, load/store, branch and lui instructions. Also wrote its test suite.</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Year" class="when">2026</td>
+                  <td data-label="Project"><h3>Concurrent Hash Table</h3><span class="sub">C</span></td>
+                  <td data-label="Details">
+                    <ul>
+                      <li>Implemented spinlocks, readers-writer locks, barriers and wait/broadcast synchronization, then used them to build a thread-safe hash table that supports concurrent inserts and deletions.</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Year" class="when">2026</td>
+                  <td data-label="Project"><h3>Cache Simulator</h3><span class="sub">C</span></td>
+                  <td data-label="Details">
+                    <ul>
+                      <li>Modeled configurable direct-mapped and set-associative caches, computing hit rate, write-backs, and bus traffic under write-back and write-through policies.</li>
                     </ul>
                   </td>
                 </tr>
