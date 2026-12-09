@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Andrea Richard</title>
   <meta name="description" content="Andrea Richard — Computer Science at Cornell Engineering. AI, robotics, and software.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preload" href="assets/fonts/CilantroCodeMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -712,6 +713,12 @@
           welcomeWrap.style.transform = `translateY(${-40 * k}px)`;
         };
         const onScroll = () => { target = progress(); fadeWelcome(); if (!raf) raf = requestAnimationFrame(tick); };
+        // "skip intro" jumps to the end of the animation, where the welcome card is fully shown
+        intro.querySelector('.intro-skip').addEventListener('click', (e) => {
+          e.preventDefault();
+          const span = intro.offsetHeight - 2 * stage.offsetHeight;
+          scrollTo({ top: intro.getBoundingClientRect().top + scrollY + span, behavior: 'smooth' });
+        });
         addEventListener('scroll', onScroll, { passive: true });
         addEventListener('resize', onScroll);
         fadeWelcome();
